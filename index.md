@@ -1,3 +1,7 @@
+---
+title: Cortex Automations
+---
+
 # Cortex Automations
 
 Cortex Automations is a set of personal tools that connect one person's own Google account to that person's own software on their own computer. It is used only by its owner. It is not offered to the public, has no other users, and has no sign-up.

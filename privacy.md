@@ -1,3 +1,8 @@
+---
+title: Privacy policy for Cortex Automations
+permalink: /privacy
+---
+
 # Privacy policy for Cortex Automations
 
 Last updated: 18 December 2026
